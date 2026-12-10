@@ -468,6 +468,8 @@ root-namespace	parseRootNamespace	rootNamespace/sysand_ode4hera_simulation-and-a
 root-namespace	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/01_CreateAndRunSimulation.sysml
 root-namespace	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/SimulationProcessDataManagement.sysml
 root-namespace	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/example_aircraft_model.sysml
+root-namespace	parseRootNamespace	rootNamespace/traffic_light_system/sysml/signalling.sysml
+root-namespace	parseRootNamespace	rootNamespace/traffic_light_system/sysml/tl.sysml
 root-namespace	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Comment_Example.sysml
 root-namespace	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Documentation_Example.sysml
 root-namespace	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Package_Example.sysml
@@ -2257,6 +2259,8 @@ semantic	parseRootNamespace	rootNamespace/sysand_ode4hera_simulation-and-analysi
 semantic	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/01_CreateAndRunSimulation.sysml
 semantic	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/SimulationProcessDataManagement.sysml
 semantic	parseRootNamespace	rootNamespace/sysand_ode4hera_spdm_2.0.0/sysml/example_aircraft_model.sysml
+semantic	parseRootNamespace	rootNamespace/traffic_light_system/sysml/signalling.sysml
+semantic	parseRootNamespace	rootNamespace/traffic_light_system/sysml/tl.sysml
 semantic	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Comment_Example.sysml
 semantic	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Documentation_Example.sysml
 semantic	parseRootNamespace	rootNamespace/training_01._Packages/sysml/Package_Example.sysml
